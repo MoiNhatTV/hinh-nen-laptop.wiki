@@ -11,3 +11,4 @@ Trong bộ ảnh này không chỉ bạn thấy được sự quyết tâm của
 ![](http://file.vforum.vn/hinh/2014/11/on-thi-29.jpg)
 Trên là những bức hình nền ôn thi dành cho các bạn .Với những ảnh bìa vui nhộn các bạn có thể thay ngay cho facebook để giúp cho facebook của bạn có thêm không khí ôn thi .Còn những bức ảnh đẹp và vui có thể dùng thay desktop máy tính hoặc làm ảnh minh họa stt facebook cũng rất thú vị .Hy vọng số ảnh tuy không nhiều này nhưng mang lại cho bạn thú vị và độc đáo riêng với stt 
 Xem thêm 
+[https://twitter.com/i/moments/1044456805395443712?lang=en](https://twitter.com/i/moments/1044456805395443712?lang=en)
